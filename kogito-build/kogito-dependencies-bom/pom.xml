@@ -164,7 +164,7 @@
     <version.com.github.stephenc.jcip>1.0-1</version.com.github.stephenc.jcip>
     <version.black.ninia>4.2.0</version.black.ninia>
     <version.com.google.collections>1.0</version.com.google.collections>
-    <version.com.google.guava>33.5.0.jre-redhat-00002</version.com.google.guava>
+    <version.com.google.guava>33.7.2.jre-redhat-00002</version.com.google.guava>
     <version.apache.commons.commons-compress>1.28.0</version.apache.commons.commons-compress>
 
     <version.tomcat.embed.core>10.1.55</version.tomcat.embed.core>
